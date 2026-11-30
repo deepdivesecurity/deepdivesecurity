@@ -41,7 +41,7 @@
   <table width="100%" border="0" cellpadding="0" cellspacing="0">
     <tr>
       <td width="50%" valign="top", align="left">
-        <p><em>Cloud Architect - Security</em></p>
+        <p><em>Security Architect & Engineer</em></p>
         <ul>
           <li>💻 &nbsp; Keeping up with system design using: </li>
             <ul>
