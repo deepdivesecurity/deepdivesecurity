@@ -43,6 +43,7 @@
       <td width="50%" valign="top", align="left">
         <p><em>Security Architect & Engineer</em></p>
         <ul>
+          <li>🎄 &nbsp;Getting festive with the <strong><a href="https://github.com/deepdivesecurity/advent-of-code-2026">2026 Advent of Code</a></strong></li>
           <li>💻 &nbsp; Keeping up with system design using: </li>
             <ul>
               <li><a href="https://www.hellointerview.com">hellointerview <img src="https://img.shields.io/badge/Premium-10B981?style=flat" alt="hellointerview Premium"></a></li>
